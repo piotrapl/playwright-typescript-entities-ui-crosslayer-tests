@@ -1,5 +1,5 @@
 /* 
-Definicje interfejsów i typów, które będą używane
+Definicje interfejsów i typów. Będą one używane
 do reprezentowania danych zwracanych przez API.
 */
 export type ApiResponseBody = {
