@@ -2,7 +2,7 @@
 // by skonfigurować kontekst przeglądarki. Można w nim ustawić różne opcje, jak
 // recordHar - recordHar.path - ścieżka do pliku, w którym zostanie zapisany plik HAR 
 // z danymi o ruchu sieciowym podczas testów. 
-// Dzięki temu można dostosować środowisko testowe do swoich potrzeb 
+// Dzięki temu można dostosować środ. testowe do swoich potrzeb 
 // i symulować różne scenariusze użytkowania.
 
 // import { defineConfig } from '@playwright/test';
