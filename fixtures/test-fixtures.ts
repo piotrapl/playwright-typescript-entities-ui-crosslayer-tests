@@ -12,6 +12,7 @@ type Fixtures = {
   positiveFlow: PositiveFlow;
 };
 
+// extend the base test with the fixtures
 export const test = base.extend<Fixtures>({
   negativeFlow: async ({ page }, use) => {
     const searchPage = new SearchPage(page);
