@@ -5,6 +5,8 @@ import { SearchPage } from '../pages/search.page';
 import { NegativeFlow } from '../flows/negative.flow';
 import { PositiveFlow } from '../flows/positive.flow';
 
+// define a type for the fixtures
+
 type Fixtures = {
   negativeFlow: NegativeFlow;
   positiveFlow: PositiveFlow;
