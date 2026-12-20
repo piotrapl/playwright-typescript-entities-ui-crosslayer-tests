@@ -11,6 +11,6 @@ export class NegativeAssert {
     expect(this.apiResponse.status).toBe(200);
     expect(this.apiResponse.body.d).toBe('');
 
-    await expect(this.messageLocator).toContainText('Nie znaleziono podmiotu');
+    await expect(this.messageLocator).toContainText('nie znaleziono podmiotu');
   }
 }
