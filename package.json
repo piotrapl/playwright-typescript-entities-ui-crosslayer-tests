@@ -10,7 +10,7 @@
         "allure:open": "allure open ./allure-report"
     },
     "devDependencies": {
-        "@playwright/test": "^1.58.2",
+        "@playwright/test": "^1.66.1",
         "@types/node": "^25.5.0",
         "allure-commandline": "^2.34.0",
         "allure-playwright": "^2.0.0",
