@@ -21,7 +21,7 @@ export class SearchPage {
 
   async open(): Promise<void> {
     await this.page.goto(ENV.baseURL);
-    await this.page.getByLabel('NIP', { exact: true }).waitFor();
+    await this.page.locator('#txtNip').waitFor({ state: 'attached' });
   }
 
   async searchBy(type: SearchType, value: string): Promise<ApiResponse> {
@@ -60,7 +60,7 @@ export class SearchPage {
     }
 
     if (type === 'nip') {
-      return this.page.getByLabel('NIP', { exact: true });
+      return this.page.locator('#txtNip');
     }
 
     return this.page.locator('#txtKrs');
