@@ -28,6 +28,7 @@ https://piotrapl.github.io/playwright-typescript-b-entities-api-ui-tests/
 Senarios implemented:
 • Scenario 1: non-existent REGON → API `{ d: "" }` + UI "Nie znaleziono podmiotu"  
 • Scenario 2: non-existent NIP → API `{ d: "" }` + UI "Nie znaleziono podmiotu"  
+• Scenario 3: non-existent KRS → API `{ d: "" }` + UI "Nie znaleziono podmiotu" 
 
 • Uses **Playwright fixtures as Dependency Injection (DI)**  
 • Clean separation: Tests → Flows → Pages → Assertions → Data  
@@ -42,7 +43,7 @@ Senarios implemented:
 • Each test runs in isolated browser context (no shared state)  
 
 • Typed API responses (TypeScript)  
-• Data-driven testing (datasets contain REGON, NIP numbers - valid but with no entity relation)  
+• Data-driven testing (datasets contain REGON, NIP, KRS numbers - valid but with no entity relation)  
 
 • Screenshots attached automatically after each test  
 • Trace files available for debugging failures  
@@ -50,7 +51,7 @@ Senarios implemented:
 • Easily scalable → new identifiers (already scaled by adding new scenario for entity search by NIP number)
 
 ##  What can be improved ?
-### 1. Unify REGON + NIP search logic
+### 1. Unify REGON + NIP + KRS search logic
 • Introduce a single search method (type: 'regon' | 'nip')
 • Remove duplicated logic across flows/pages
 • Improve scalability and maintainability
